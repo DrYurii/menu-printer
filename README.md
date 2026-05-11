@@ -17,7 +17,7 @@ This project demonstrates two approaches (recursive and stack-based) to printing
 
 Clone this repository and install dependencies:
 npm i
-x
+xy
 Run the recursive version:
 node src/menuRecursive.js
 
