@@ -13,7 +13,7 @@ This project demonstrates two approaches (recursive and stack-based) to printing
 - [Node.js](https://nodejs.org/) (v14+ recommended)
 - npm (comes with Node)
 
-## Installation
+## Installationtrhrj
 
 Clone this repository and install dependencies:
 npm i
