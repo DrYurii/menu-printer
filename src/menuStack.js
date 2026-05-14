@@ -35,6 +35,8 @@ const printStack = () => {
       );
   }
 
+  console.log(123);
+
   return output;
 }
 
